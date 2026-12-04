@@ -1,11 +1,11 @@
 ---
-title: "On the Perception Bottleneck of VLMs for Chart Understanding"
+title: "C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models"
 collection: publications
-category: preprints
-permalink: /publication/vision4chart
-excerpt: 'First-author arXiv publication.'
-date: 2025-01-01
-venue: 'arXiv'
-citation: "Junteng Liu, Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, and Junxian He (2025). <i>On the Perception Bottleneck of VLMs for Chart Understanding.</i> arXiv."
+category: conferences
+permalink: /publication/c-eval
+excerpt: 'Co-authored publication at NeurIPS 2023.'
+date: 2023-01-01
+venue: 'NeurIPS 2023'
+citation: "Yuzhen Huang, Yuzhuo Bai, Zhihao Zhu, Junlei Zhang, Jinghan Zhang, Tangjun Su, Junteng Liu, Chuancheng Lv, Yikai Zhang, Jiayi Lei, Yao Fu, Maosong Sun, and Junxian He (2023). <i>C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models.</i> NeurIPS 2023."
 ---
-**Junteng Liu** is the first author.
+Co-authored publication.

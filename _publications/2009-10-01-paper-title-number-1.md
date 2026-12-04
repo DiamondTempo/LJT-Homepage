@@ -1,11 +1,11 @@
 ---
-title: "SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond"
+title: "Composing Parameter-Efficient Modules with Arithmetic Operations"
 collection: publications
-category: preprints
-permalink: /publication/synlogic
-excerpt: 'First-author arXiv publication.'
-date: 2025-01-01
-venue: 'arXiv'
-citation: "Junteng Liu, Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, and Junxian He (2025). <i>SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond.</i> arXiv."
+category: conferences
+permalink: /publication/composing-parameter-efficient-modules
+excerpt: 'Co-authored publication at NeurIPS 2023.'
+date: 2023-01-01
+venue: 'NeurIPS 2023'
+citation: "Jinghan Zhang, Shiqi Chen, Junteng Liu, and Junxian He (2023). <i>Composing Parameter-Efficient Modules with Arithmetic Operations.</i> NeurIPS 2023."
 ---
-**Junteng Liu** is the first author.
+Co-authored publication.

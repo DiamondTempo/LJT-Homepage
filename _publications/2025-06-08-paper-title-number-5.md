@@ -1,11 +1,11 @@
 ---
-title: "C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models"
+title: "SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond"
 collection: publications
-category: conferences
-permalink: /publication/c-eval
-excerpt: 'Co-authored publication at NeurIPS 2023.'
-date: 2023-01-01
-venue: 'NeurIPS 2023'
-citation: "Yuzhen Huang, Yuzhuo Bai, Zhihao Zhu, Junlei Zhang, Jinghan Zhang, Tangjun Su, Junteng Liu, Chuancheng Lv, Yikai Zhang, Jiayi Lei, Yao Fu, Maosong Sun, and Junxian He (2023). <i>C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models.</i> NeurIPS 2023."
+category: preprints
+permalink: /publication/synlogic
+excerpt: 'First-author arXiv publication.'
+date: 2025-01-01
+venue: 'arXiv'
+citation: "Junteng Liu, Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, and Junxian He (2025). <i>SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond.</i> arXiv."
 ---
-Co-authored publication.
+**Junteng Liu** is the first author.
